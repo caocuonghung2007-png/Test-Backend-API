@@ -1,0 +1,31 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Cuong Hung", email = "haiteo123@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.20.1",
+    "boto3>=1.44.21",
+    "dotenv>=0.9.9",
+    "fastapi>=0.165.2",
+    "filetype>=1.2.0",
+    "psycopg2-binary>=2.9.13",
+    "pwdlib[argon2]>=0.4.2",
+    "pyjwt>=2.15.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "python-multipart>=0.0.34",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+test = "src.test.backend.app.main:app"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

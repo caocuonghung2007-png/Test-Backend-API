@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload File Page</title>
+</head>
+<body>
+    <div id="authSection">
+        <h3>Login</h3>
+        <input type="text" id="loginUsername" placeholder="Email hoặc Username" />
+        <input type="password" id="loginPassword" placeholder="Mật khẩu" />
+        <button onclick="login()">Login</button>
+
+        <h3>Register</h3>
+        <input type="text" id="regUsername" placeholder="Email hoặc Username" />
+        <input type="password" id="regPassword" placeholder="Mật khẩu" />
+        <button onclick="register()">Register</button>
+    </div>
+
+    <div id="uploadSection" style="display: none;">
+        <button onclick="logout()">Logout</button>
+        <hr />
+        <input type="file" id="fileInput" />
+        <button onclick="uploadFile()">Upload</button>
+        <div>
+            <input type="text" id="searchInput" placeholder="Tìm kiếm tên file..." onkeydown="if(event.key==='Enter') loadFiles(1)">
+            <button type="button" onclick="loadFiles(1)">Tìm</button>
+        </div>
+        
+        <ul id="fileList"></ul>
+
+        <div id="pagination">
+            <button id="prev-btn" type="button">Trước</button>
+            <span id="page-info"></span>
+            <button id="next-btn" type="button">Sau</button>
+        </div>
+
+        <iframe id="viewer" style="width: 100%; height: 600px; border: 1px solid #ccc;"></iframe>
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
